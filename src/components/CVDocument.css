@@ -1,0 +1,126 @@
+.cv-paper {
+    background: white;
+    min-height: 842px;
+    /* A4 aspect ratio approx */
+    width: 100%;
+    padding: 40px;
+    color: #111827;
+    font-family: 'Inter', sans-serif;
+    text-align: left;
+    border-radius: 4px;
+}
+
+.cv-header {
+    border-bottom: 2px solid #E5E7EB;
+    padding-bottom: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.cv-name {
+    font-size: 2.25rem;
+    font-weight: 800;
+    color: #111827;
+    margin-bottom: 0.25rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.cv-role {
+    font-size: 1.25rem;
+    color: #4F46E5;
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+}
+
+.cv-contact {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    font-size: 0.9rem;
+    color: #4B5563;
+}
+
+.cv-contact-item {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+}
+
+.cv-section {
+    margin-bottom: 1.5rem;
+    position: relative;
+}
+
+.cv-section-title {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #111827;
+    border-bottom: 1px solid #E5E7EB;
+    padding-bottom: 0.5rem;
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.cv-text {
+    font-size: 0.95rem;
+    color: #374151;
+    line-height: 1.6;
+    white-space: pre-wrap;
+}
+
+.cv-skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.cv-skill-pill {
+    background: #F3F4F6;
+    color: #374151;
+    padding: 0.25rem 0.75rem;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+/* Hover Actions */
+.section-actions {
+    opacity: 0;
+    transition: opacity 0.2s;
+}
+
+.cv-section:hover .section-actions {
+    opacity: 1;
+}
+
+.icon-btn {
+    background: white;
+    border: 1px solid #E5E7EB;
+    border-radius: 4px;
+    padding: 0.3rem;
+    color: #6B7280;
+    cursor: pointer;
+    display: inline-flex;
+    transition: all 0.2s;
+}
+
+.icon-btn:hover {
+    background: #F3F4F6;
+    color: #4F46E5;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.spin {
+    animation: spin 1s linear infinite;
+    color: #4F46E5;
+}
